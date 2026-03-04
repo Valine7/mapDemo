@@ -1,0 +1,30 @@
+# Unity 默认忽略规则（GitHub官方模板）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 存储序列化文件（可选，根据项目需求）
+/[Aa]ssets/[Rr]esources/[Aa]sset[Dd]atabase*
+
+# 打包相关
+/[Pp]ackages/[Mm]anifest.json.meta
+
+# 其他临时文件
+*.pidb
+*.pdb.meta
+.DS_Store
+*.suo
+*.user
+*.userprefs
+*.pidb.meta
+*.sln
+*.sln.meta
+# Visual Studio 缓存文件（VS Code用户也需过滤）
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
