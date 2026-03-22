@@ -14,7 +14,8 @@ GameObject:
   - component: {fileID: 2894463335099472389}
   - component: {fileID: 4550217308204934658}
   - component: {fileID: 3029363840895350962}
-  m_Layer: 0
+  - component: {fileID: -1161959256049199902}
+  m_Layer: 6
   m_Name: Archer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -156,12 +157,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4aafed7cc78febb4096b585179ea76cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyName: 
-  maxHealth: 100
-  currentHealth: 0
-  damageToPlayer: 1
-  moneyReward: 10
-  movement: {fileID: 0}
   moveSpeed: 1
   rotationSpeed: 10
   waypointSystem: {fileID: 0}
+  enemy: {fileID: 0}
+--- !u!114 &-1161959256049199902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4189231450896769332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc39a196c2bc6764291485f8ca15b944, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyName: 
+  maxHealth: 100
+  currentHealth: 50
+  damageToPlayer: 1
+  moneyReward: 10
+  attackPower: 10
+  defense: 0
+  magicResist: 0
+  attackRange: 1
+  attackInterval: 2
+  skeletonAnimation: {fileID: 0}
+  attackAnimationName: Attack
+  moveAnimationName: Move
+  movement: {fileID: 0}

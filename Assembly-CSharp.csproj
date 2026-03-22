@@ -64,12 +64,12 @@
     <Compile Include="Assets\Script\Enemy\EnemyData.cs" />
     <Compile Include="Assets\Script\Core\Data\OperatorData.cs" />
     <Compile Include="Assets\Script\UI\OperatorButton.cs" />
+    <Compile Include="Assets\Script\Gameplay\Deployable\DeployableTile.cs" />
     <Compile Include="Assets\Script\Managers\GameManager.cs" />
     <Compile Include="Assets\Script\Enemy\WaypointSystem.cs" />
     <Compile Include="Assets\Script\UI\SettingsPanel.cs" />
     <Compile Include="Assets\Script\Gameplay\Operators\Operator.cs" />
     <Compile Include="Assets\Script\UI\SettingsButton.cs" />
-    <Compile Include="Assets\Script\Gameplay\Tiles\DeployableTile.cs" />
     <Compile Include="Assets\Script\Managers\DeploymentManager.cs" />
     <Compile Include="Assets\Script\UI\SceneTest.cs" />
     <Compile Include="Assets\Script\UI\SimpleSceneChanger.cs" />
