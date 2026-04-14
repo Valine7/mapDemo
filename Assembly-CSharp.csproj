@@ -60,22 +60,29 @@
     <Analyzer Include="D:\software\Unity\2022.3.62f3c1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Script\Gameplay\Operators\AttackRangeCell.cs" />
     <Compile Include="Assets\Script\Enemy\Enemy.cs" />
-    <Compile Include="Assets\Script\Enemy\EnemyData.cs" />
+    <Compile Include="Assets\Script\Core\Data\EnemyData.cs" />
+    <Compile Include="Assets\Script\UI\StageSelect.cs" />
     <Compile Include="Assets\Script\Core\Data\OperatorData.cs" />
     <Compile Include="Assets\Script\UI\OperatorButton.cs" />
     <Compile Include="Assets\Script\Gameplay\Deployable\DeployableTile.cs" />
     <Compile Include="Assets\Script\Managers\GameManager.cs" />
     <Compile Include="Assets\Script\Enemy\WaypointSystem.cs" />
     <Compile Include="Assets\Script\UI\SettingsPanel.cs" />
+    <Compile Include="Assets\Script\Managers\EntityManager.cs" />
     <Compile Include="Assets\Script\Gameplay\Operators\Operator.cs" />
+    <Compile Include="Assets\Script\Managers\HealthBarManager.cs" />
     <Compile Include="Assets\Script\UI\SettingsButton.cs" />
+    <Compile Include="Assets\Script\Gameplay\Operators\TargetSelector.cs" />
     <Compile Include="Assets\Script\Managers\DeploymentManager.cs" />
     <Compile Include="Assets\Script\UI\SceneTest.cs" />
     <Compile Include="Assets\Script\UI\SimpleSceneChanger.cs" />
     <Compile Include="Assets\Script\Enemy\EnemySpawner.cs" />
+    <Compile Include="Assets\Script\UI\MainMenu.cs" />
     <Compile Include="Assets\Script\Enemy\EnemyMovement.cs" />
     <Compile Include="Assets\Script\Gameplay\TimeControl\PauseButton.cs" />
+    <Compile Include="Assets\Script\Managers\AudioManager.cs" />
     <Compile Include="Assets\Script\Gameplay\TimeControl\SpeedButton.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -138,7 +138,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4aafed7cc78febb4096b585179ea76cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 2
+  moveSpeed: 1
   rotationSpeed: 10
   waypointSystem: {fileID: 0}
   enemy: {fileID: 7950015637899143177}
@@ -154,20 +154,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc39a196c2bc6764291485f8ca15b944, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyName: 
-  maxHealth: 100
-  currentHealth: 50
+  enemyName: Dog
+  maxHealth: 820
+  currentHealth: 820
   damageToPlayer: 1
   moneyReward: 10
-  attackPower: 10
+  attackPower: 190
   defense: 0
   magicResist: 0
   attackRange: 1
   attackInterval: 2
+  isRanged: 0
   skeletonAnimation: {fileID: 4643551786156735115}
   attackAnimationName: Attack
-  moveAnimationName: Move
+  moveAnimationName: Run_Loop
+  idleAnimationName: Idle
   movement: {fileID: 0}
+  enemyData:
+    enemyName: 
+    enemyPrefab: {fileID: 0}
+    health: 100
+    damageToPlayer: 1
+    moneyReward: 10
+    moveSpeed: 2
+    attackPower: 10
+    defense: 0
+    magicResist: 0
+    attackRange: 1
+    attackInterval: 2
+    icon: {fileID: 0}
+    enemyColor: {r: 1, g: 1, b: 1, a: 1}
+    attackSound: {fileID: 8300000, guid: 7937b94d3a4e1ba42b9c7cdbeaef26ad, type: 3}
+    isRanged: 0
 --- !u!65 &7036230122509514245
 BoxCollider:
   m_ObjectHideFlags: 0

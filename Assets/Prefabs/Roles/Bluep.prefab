@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2782392885781376086}
   - component: {fileID: 6917963697033407674}
   - component: {fileID: 1456384244253061900}
-  m_Layer: 7
+  m_Layer: 9
   m_Name: BlockTrigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 3379403367759368583}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -10.566666, y: -0.013333359, z: -3.333333}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -76,6 +76,7 @@ GameObject:
   - component: {fileID: 611501489415181936}
   - component: {fileID: 5124959002639392130}
   - component: {fileID: 6019609513908080219}
+  - component: {fileID: -79370087660752585}
   m_Layer: 7
   m_Name: Bluep
   m_TagString: Untagged
@@ -201,20 +202,20 @@ MonoBehaviour:
   operatorName: "\u84DD\u6BD2"
   operatorType: 1
   deploymentCost: 12
-  attackRange: 2
   attack: 10
   attackInterval: 2
   maxHealth: 100
-  currentHealth: 0
   defense: 0
   magicResist: 0
-  attackRadius: 2
   blockCount: 1
   redeployTime: 10
+  currentHealth: 0
   skeletonAnimation: {fileID: 611501489415181936}
   deployAnimationName: Start
   idleAnimationName: Idle
   attackAnimationName: Attack
+  currentDirection: 0
+  attackRangeCellPrefab: {fileID: 5996875458038882365, guid: fd21da19d4c4df34a92103d72bcaf4cb, type: 3}
   isPreview: 0
   sourceData:
     operatorName: 
@@ -222,15 +223,16 @@ MonoBehaviour:
     operatorPrefab: {fileID: 0}
     deploymentCost: 0
     operatorIcon: {fileID: 0}
-    attackRange: 0
-    attackRadius: 2
-    attack: 10
+    isMedic: 0
+    attack: 262
     attackInterval: 2
-    maxHealth: 100
-    defense: 0
-    magicResist: 0
+    maxHealth: 1230
+    defense: 130
+    magicResist: 5
     blockCount: 1
     redeployTime: 10
+    attackOffsets: []
+    attackSound: {fileID: 8300000, guid: 80ce285132ff9ad42a6546d25865aa19, type: 3}
 --- !u!65 &6019609513908080219
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -250,5 +252,32 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 3.04, y: 4.01, z: 1}
+  m_Center: {x: 0, y: 1.5, z: 0}
+--- !u!54 &-79370087660752585
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7796955058152936799}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

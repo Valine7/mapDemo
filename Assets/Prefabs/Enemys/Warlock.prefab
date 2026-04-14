@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 3388713758686552582}
   - component: {fileID: 3320532966466379189}
   - component: {fileID: 5560610112998745950}
-  - component: {fileID: 1452270750693297787}
   - component: {fileID: -7330469614275269748}
   - component: {fileID: 6546212969388566794}
   - component: {fileID: 6213247229928817928}
@@ -125,22 +124,6 @@ MonoBehaviour:
   _animationName: Move
   loop: 1
   timeScale: 1
---- !u!114 &1452270750693297787
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5651374101883943959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4aafed7cc78febb4096b585179ea76cf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  moveSpeed: 1
-  rotationSpeed: 10
-  waypointSystem: {fileID: 0}
-  enemy: {fileID: 0}
 --- !u!65 &-7330469614275269748
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -174,7 +157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4aafed7cc78febb4096b585179ea76cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 0.8
+  moveSpeed: 0.4
   rotationSpeed: 10
   waypointSystem: {fileID: 0}
   enemy: {fileID: 0}
@@ -190,17 +173,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc39a196c2bc6764291485f8ca15b944, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyName: 
-  maxHealth: 100
-  currentHealth: 50
+  enemyName: Warlock
+  maxHealth: 2000
+  currentHealth: 2000
   damageToPlayer: 1
   moneyReward: 10
-  attackPower: 10
-  defense: 1
-  magicResist: 1
-  attackRange: 1
+  attackPower: 300
+  defense: 120
+  magicResist: 15
+  attackRange: 2
   attackInterval: 2
+  isRanged: 0
   skeletonAnimation: {fileID: 0}
   attackAnimationName: Attack
   moveAnimationName: Move
+  idleAnimationName: Idle
   movement: {fileID: 0}
+  enemyData:
+    enemyName: 
+    enemyPrefab: {fileID: 0}
+    health: 100
+    damageToPlayer: 1
+    moneyReward: 10
+    moveSpeed: 2
+    attackPower: 10
+    defense: 0
+    magicResist: 0
+    attackRange: 1
+    attackInterval: 2
+    icon: {fileID: 0}
+    enemyColor: {r: 1, g: 1, b: 1, a: 1}
+    attackSound: {fileID: 8300000, guid: 1f674c6fd3d699a4aa3aecd008a6f81c, type: 3}
+    isRanged: 0

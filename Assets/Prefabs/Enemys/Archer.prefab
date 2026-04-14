@@ -157,7 +157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4aafed7cc78febb4096b585179ea76cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 1
+  moveSpeed: 0.5
   rotationSpeed: 10
   waypointSystem: {fileID: 0}
   enemy: {fileID: 0}
@@ -173,17 +173,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc39a196c2bc6764291485f8ca15b944, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyName: 
-  maxHealth: 100
-  currentHealth: 50
+  enemyName: Archer
+  maxHealth: 1400
+  currentHealth: 1400
   damageToPlayer: 1
   moneyReward: 10
-  attackPower: 10
-  defense: 0
+  attackPower: 240
+  defense: 100
   magicResist: 0
-  attackRange: 1
-  attackInterval: 2
+  attackRange: 2
+  attackInterval: 10
+  isRanged: 1
   skeletonAnimation: {fileID: 0}
   attackAnimationName: Attack
   moveAnimationName: Move
+  idleAnimationName: Idle
   movement: {fileID: 0}
+  enemyData:
+    enemyName: 
+    enemyPrefab: {fileID: 0}
+    health: 100
+    damageToPlayer: 1
+    moneyReward: 10
+    moveSpeed: 2
+    attackPower: 10
+    defense: 0
+    magicResist: 0
+    attackRange: 1
+    attackInterval: 2
+    icon: {fileID: 0}
+    enemyColor: {r: 1, g: 1, b: 1, a: 1}
+    attackSound: {fileID: 8300000, guid: 688d61bda95c18840b73f39b2f5aa3ff, type: 3}
+    isRanged: 0

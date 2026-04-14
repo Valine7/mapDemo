@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8125922534976664564}
   - component: {fileID: -4315850210941943862}
   - component: {fileID: 7607449877842526242}
+  - component: {fileID: 4978503156763222851}
   m_Layer: 7
   m_Name: Ansel
   m_TagString: Untagged
@@ -139,20 +140,20 @@ MonoBehaviour:
   operatorName: "\u5B89\u585E\u5C14"
   operatorType: 1
   deploymentCost: 10
-  attackRange: 2
   attack: 10
   attackInterval: 2
   maxHealth: 100
-  currentHealth: 0
   defense: 0
   magicResist: 0
-  attackRadius: 2
   blockCount: 1
   redeployTime: 10
+  currentHealth: 0
   skeletonAnimation: {fileID: 8125922534976664564}
   deployAnimationName: Start
   idleAnimationName: Idle
   attackAnimationName: Attack
+  currentDirection: 0
+  attackRangeCellPrefab: {fileID: 5996875458038882365, guid: fd21da19d4c4df34a92103d72bcaf4cb, type: 3}
   isPreview: 0
   sourceData:
     operatorName: 
@@ -160,15 +161,16 @@ MonoBehaviour:
     operatorPrefab: {fileID: 0}
     deploymentCost: 0
     operatorIcon: {fileID: 0}
-    attackRange: 0
-    attackRadius: 2
-    attack: 10
+    isMedic: 0
+    attack: 181
     attackInterval: 2
-    maxHealth: 100
-    defense: 0
+    maxHealth: 1135
+    defense: 109
     magicResist: 0
     blockCount: 1
     redeployTime: 10
+    attackOffsets: []
+    attackSound: {fileID: 8300000, guid: 320e88a045d73cb44b3993ebaf909b90, type: 3}
 --- !u!65 &7607449877842526242
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -188,8 +190,35 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 3.04, y: 4.01, z: 1}
+  m_Center: {x: 0, y: 1.5, z: 0}
+--- !u!54 &4978503156763222851
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248438336328236105}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &5005665006737057029
 GameObject:
   m_ObjectHideFlags: 0

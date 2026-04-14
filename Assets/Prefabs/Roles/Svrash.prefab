@@ -76,7 +76,7 @@ GameObject:
   - component: {fileID: 5472189971274529947}
   - component: {fileID: 2864574704740029430}
   - component: {fileID: 2411781315589535987}
-  - component: {fileID: 7048810241146236632}
+  - component: {fileID: -2528363765046026355}
   m_Layer: 7
   m_Name: Svrash
   m_TagString: Untagged
@@ -215,6 +215,7 @@ MonoBehaviour:
   idleAnimationName: Idle
   attackAnimationName: Attack
   currentDirection: 0
+  attackRangeCellPrefab: {fileID: 5996875458038882365, guid: fd21da19d4c4df34a92103d72bcaf4cb, type: 3}
   isPreview: 0
   sourceData:
     operatorName: 
@@ -222,15 +223,17 @@ MonoBehaviour:
     operatorPrefab: {fileID: 0}
     deploymentCost: 0
     operatorIcon: {fileID: 0}
-    attack: 10
+    isMedic: 0
+    attack: 222
     attackInterval: 2
-    maxHealth: 100
-    defense: 0
-    magicResist: 0
+    maxHealth: 1536
+    defense: 100
+    magicResist: 10
     blockCount: 2
     redeployTime: 10
     attackOffsets:
     - {x: 0, y: 0}
+    attackSound: {fileID: 8300000, guid: f7142b54409d8c64499b437551283e44, type: 3}
 --- !u!65 &2411781315589535987
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -250,9 +253,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!54 &7048810241146236632
+  m_Size: {x: 3.04, y: 4.0106134, z: 1}
+  m_Center: {x: 0, y: 1.5, z: 0}
+--- !u!54 &-2528363765046026355
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
